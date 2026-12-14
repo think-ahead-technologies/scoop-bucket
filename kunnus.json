@@ -1,19 +1,19 @@
 {
-    "version": "1.2.1",
+    "version": "1.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/think-ahead-technologies/kunnus-scanner/releases/download/v1.2.1/kunnus_windows_amd64.zip",
+            "url": "https://github.com/think-ahead-technologies/kunnus-scanner/releases/download/v1.3.0/kunnus_windows_amd64.zip",
             "bin": [
                 "kunnus.exe"
             ],
-            "hash": "ce457033065bbcbd4233c57c4c2347bdd6a697cf75a403e4eea096397cf864f5"
+            "hash": "57b20064881d7d31f22ad265df432f3478df541a55a69438d827bf8e9d6bd9e5"
         },
         "arm64": {
-            "url": "https://github.com/think-ahead-technologies/kunnus-scanner/releases/download/v1.2.1/kunnus_windows_arm64.zip",
+            "url": "https://github.com/think-ahead-technologies/kunnus-scanner/releases/download/v1.3.0/kunnus_windows_arm64.zip",
             "bin": [
                 "kunnus.exe"
             ],
-            "hash": "9bdc35f2f59382155e153964a03abd398ced0b9c41ab9ae91e0ea6d4e25e80b1"
+            "hash": "335fb0b85722f4e5eedf940d94e3e9fef2c322f94959b4512b2db2d4e26d574b"
         }
     },
     "homepage": "https://github.com/think-ahead-technologies/kunnus-scanner",
